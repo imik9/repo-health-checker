@@ -1,0 +1,24 @@
+{
+  "name": "repo-health-checker",
+  "version": "0.1.0",
+  "description": "CLI tool that audits GitHub repositories and generates practical health reports.",
+  "type": "module",
+  "bin": {
+    "repo-health": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "check": "npm run lint && npm test"
+  },
+  "keywords": [
+    "github",
+    "repository",
+    "cli",
+    "audit",
+    "health-check"
+  ],
+  "author": "",
+  "license": "MIT"
+}
