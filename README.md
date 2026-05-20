@@ -59,6 +59,18 @@ npm run check
 
 This project is intentionally portfolio-friendly: it has a clear CLI interface, separated core logic, filesystem analysis, scoring rules, tests, and documentation. It is small enough to understand quickly but structured like a maintainable tool.
 
+## Motivation
+
+I built this project to practice creating a real developer tool, not just a small demo app. The idea is simple: many repositories miss basic things like a README, tests, license, or CI, and this CLI helps notice those gaps quickly.
+
+This project also helped me practice Node.js, working with the file system, writing tests, separating logic into modules, and preparing a repository so it looks clean on GitHub.
+
+## About The Development
+
+This is one of my learning projects, so I tried to keep the code readable and organized. I am still improving my development skills, and I plan to add more checks and better reports over time.
+
+If you find mistakes, bugs, or strange behavior, sorry about that. Feedback and suggestions are welcome.
+
 ## License
 
 MIT
